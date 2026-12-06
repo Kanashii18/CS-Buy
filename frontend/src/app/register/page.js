@@ -22,9 +22,9 @@ export default function Register(){
      }, [loggedIn]);
 
      if (loading) {
-               return <div className="w-full h-screen max-sm:h-max overflow-hidden bg-[#1a1a2e] flex flex-col justify-center">
+               return <div className="w-full h-screen overflow-hidden bg-[#1a1a2e] flex flex-col justify-center">
                          <Go_home/>
-                         <main className="w-screen h-screen max-sm:h-max overflow-hidden grid grid-rows-[1.2fr_0.05fr]">
+                         <main className="w-screen h-screen overflow-hidden grid grid-rows-[1.2fr_0.05fr]">
                               <LoadingScreen />
                          </main>
                          {<Foot/> ? <Foot/> : <div>Loading...</div>}
@@ -33,9 +33,9 @@ export default function Register(){
  
      return (
           <>   
-               <div className="w-full h-screen max-sm:h-max overflow-hidden bg-[#1a1a2e] flex flex-col justify-center h-auto">
+               <div className="w-full min-h-dvh bg-[#1a1a2e] flex flex-col">
                     <Go_home/>
-                    <main className="w-screen h-screen max-sm:h-max overflow-hidden grid grid-rows-[1.2fr_0.05fr]">
+                    <main className="w-full flex-1 flex items-center justify-center pb-6 sm:py-3">
                          <Register_Container />
                     </main>
                     <Foot/>   

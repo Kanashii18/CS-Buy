@@ -11,7 +11,8 @@
           "a": "tsx ./backend/api/api.ts",
           "api": "node --watch ./backend/api/api.ts",
           "build": "next build frontend",
-          "start": "next start frontend"
+          "start": "next start frontend",
+          "dev": "next dev frontend"
      },
      "dependencies": {
           "@fastify/cookie": "^11.0.2",
