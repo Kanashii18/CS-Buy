@@ -1,9 +1,9 @@
 export default function seller_card({seller, Loadingdiv}){
      return(
           <>
-               <div className="flex w-full gap-[8%] pl-[5%] justify-center items-center">
+               <div className="flex w-full gap-[8%] pl-[5%] justify-center items-center max-[38rem]:min-w-0">
                     <a href={`/dashboard/profile?id=${seller.user_id}`} className="contents">
-                         <div className="overflow-hidden rounded-[50%] flex justify-center items-center aspect-square">
+                         <div className="overflow-hidden rounded-[50%] flex justify-center items-center aspect-square max-[38rem]:shrink-0">
                               
                               {
                                    seller.img && seller.username ?
@@ -19,7 +19,7 @@ export default function seller_card({seller, Loadingdiv}){
                                    
                               }
                          </div>
-                         <h3> 
+                         <h3 className="max-[38rem]:min-w-0 max-[38rem]:truncate"> 
                               {
                                    seller.img && seller.username ?
                                    <strong className="text-[hsl(0_0%_80%)]">

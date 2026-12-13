@@ -31,7 +31,7 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
      return(
           <>
                <div className="flex h-full">
-                    <div className="w-full h-full flex flex-col justify-center items-center gap-12">
+                    <div className="w-full h-full flex flex-col justify-center items-center gap-12 max-[38rem]:gap-8">
                          <div className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center" id="seller-buy-content">
                               <SellerCard seller={seller} Loadingdiv={Loadingdiv} />
                          </div>
@@ -45,7 +45,7 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
                                    onClick={handleCheckout}
                                    id="purchase-product-buttom"
                                    type="submit"
-                                   className="px-20 whitespace-nowrap h-[3.3rem] rounded-[5px] text-white bg-[#121212] border-2 border-[#578726] cursor-pointer bg-[linear-gradient(to_right,_#12401117_50%,_#121212_50%)] bg-[length:200%_100%] bg-right-bottom transition-[background-position] duration-[400ms] ease-[ease] hover:bg-left-bottom"
+                                   className="px-20 whitespace-nowrap h-[3.3rem] rounded-[5px] text-white bg-[#121212] border-2 border-[#578726] cursor-pointer bg-[linear-gradient(to_right,_#12401117_50%,_#121212_50%)] bg-[length:200%_100%] bg-right-bottom transition-[background-position] duration-[400ms] ease-[ease] hover:bg-left-bottom max-[38rem]:w-[90%] max-[38rem]:px-0"
                               >
                                    {loading ? (
                                         <img
