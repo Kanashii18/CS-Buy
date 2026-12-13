@@ -15,7 +15,7 @@ export default function ProductCard({ product }) {
           <div className="w-60 justify-self-center max-[38rem]:flex max-[38rem]:w-full max-[38rem]:h-full max-[38rem]:justify-center">
                <article
                     id={product.product_id}
-                    className="relative z-[1] h-auto p-[0.43rem] max-sm:p-[0.13rem] bg-white/10 flex flex-col justify-start items-center text-[#2e1a1a] rounded-[3px] overflow-hidden [container-type:inline-size] before:content-[''] before:absolute before:inset-[-2px] before:bg-[conic-gradient(from_0deg,transparent_0deg_10deg,#492770_20deg_180deg,#381b57_180deg_320deg,transparent_320deg_360deg)] before:rounded-[20px] before:animate-[spin-glow_6s_linear_infinite] before:blur-[38px] before:brightness-[3.3] before:-z-[1] max-[38rem]:w-full max-[38rem]:h-auto max-[38rem]:min-w-[18rem] max-[38rem]:aspect-square max-[38rem]:h-full max-[38rem]:w-full max-[38rem]:flex max-[38rem]:justify-center"
+                    className="relative z-[1] h-auto p-[0.43rem] max-sm:p-[0.13rem] bg-white/10 flex flex-col justify-start items-center text-[#2e1a1a] rounded-[3px] overflow-hidden [container-type:inline-size] before:content-[''] before:absolute before:inset-[-2px] before:bg-[conic-gradient(from_0deg,transparent_0deg_10deg,#492770_20deg_180deg,#381b57_180deg_320deg,transparent_320deg_360deg)] before:rounded-[20px] before:animate-[spin-glow_6s_linear_infinite] before:blur-[38px] before:brightness-[3.3] before:-z-[1] max-[38rem]:w-full max-[38rem]:h-auto max-[38rem]:min-w-[18rem] max-[38rem]:h-min max-[38rem]:h-full max-[38rem]:w-full max-[38rem]:flex max-[38rem]:justify-center"
                >
                     {/* globals.css needed:
                         @keyframes spin-glow { to { transform: rotate(360deg); } }
@@ -26,7 +26,7 @@ export default function ProductCard({ product }) {
                          itemProp="url"
                          itemScope
                          itemType="http://schema.org/Product"
-                         className="no-underline bg-[#0d1412] w-full flex flex-col max-[38rem]:grid max-[38rem]:grid-cols-1 max-[38rem]:[grid-template-rows:0.34fr_1fr] max-[38rem]:gap-1 max-[38rem]:p-3 max-[38rem]:w-[95%] max-[38rem]:h-[95%] max-[38rem]:bg-black"
+                         className="no-underline bg-[#0d1412] w-full flex flex-col max-[38rem]:grid max-[38rem]:grid-cols-1 max-[38rem]:[grid-template-rows:0.34fr_min-content] max-[38rem]:gap-1 max-[38rem]:p-3 max-[38rem]:m-[0.6rem] max-[38rem]:w-[95%] max-[38rem]:h-[95%] max-[38rem]:bg-black"
                     >
                          <div className="contents max-[38rem]:hidden text-white/80">
                               <div className="flex bg-[#0f0f12] py-[0.2rem]">
@@ -95,20 +95,20 @@ export default function ProductCard({ product }) {
                                         itemType="http://schema.org/Organization"
                                         className="rounded-[5px] p-0 flex flex-col bg-[#201d20a8] justify-evenly py-2 h-full w-full"
                                    >
-                                        <h3 className="text-left px-4 text-[1.02rem] text-center text-[#bfb6c6] max-[38rem]:text-[1.34rem]">
+                                        <h3 className="text-left px-4 text-[1.02rem] text-center text-[#bfb6c6] max-[38rem]:text-[0.94rem]">
                                              {product.seller_name}
                                         </h3>
 
                                         <div className="flex flex-wrap justify-left items-center">
-                                             <h4 className="px-4 text-left text-[1.02rem] text-[#bfb6c6] max-[38rem]:text-[1.5rem]">
+                                             <h4 className="px-4 text-left text-[1.02rem] text-[#bfb6c6] max-[38rem]:text-[1.1rem]">
                                                   {product.seller_rate}%
                                              </h4>
-                                             <h4 className="text-left text-[1.02rem] text-[#bfb6c6] max-[38rem]:text-[1.45rem]">
+                                             <h4 className="text-left text-[1.02rem] text-[#bfb6c6] max-[38rem]:text-[1.05rem]">
                                                   [{product.quantity}]
                                              </h4>
                                         </div>
 
-                                        <p className="px-4 text-left w-auto h-auto text-[1.7rem] box-border text-white/85 flex gap-[1rem]">
+                                        <p className="px-4 text-left w-auto h-auto text-[1.3rem] box-border text-white/85 flex gap-[1rem]">
                                              $<span itemProp="price" content={product.price}>
                                                   {product.price}
                                              </span>
