@@ -10,7 +10,7 @@
           "test": "node --experimental-vm-modules ./node_modules/jest/bin/jest.js backend/**/* --runInBand --verbose",
           "a": "tsx ./backend/api/api.ts",
           "api": "node --watch ./backend/api/api.ts",
-          "build": "next build frontend",
+          "build": "next build frontend && npm run a",
           "start": "next start frontend"
      },
      "dependencies": {
