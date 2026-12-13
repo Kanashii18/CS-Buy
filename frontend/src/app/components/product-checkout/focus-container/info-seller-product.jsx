@@ -1,5 +1,6 @@
 import SellerCard from "./seller-card/seller_info_card";
 import Details_card from "./seller-card/seller_details_card";
+import Trust_badges from "./trust-badges";
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 const loaderSvg = "../assets/icons/loader/payment_loader.svg";
@@ -31,8 +32,8 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
      return(
           <>
                <div className="flex h-full">
-                    <div className="w-full h-full flex flex-col justify-center items-center gap-12 max-[65.0625rem]:justify-between max-[65.0625rem]:gap-4 max-[38rem]:gap-2">
-                         <div className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center max-[65.0625rem]:mt-0 max-[65.0625rem]:w-full max-[38rem]:h-auto max-[38rem]:flex-col max-[38rem]:gap-1 max-[38rem]:py-1" id="seller-buy-content">
+                    <div className="w-full h-full flex flex-col justify-center items-center gap-10 max-[65.0625rem]:justify-between max-[65.0625rem]:gap-5 max-[38rem]:gap-3">
+                         <div className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center max-[65.0625rem]:mt-0 max-[65.0625rem]:w-full max-[38rem]:h-auto max-[38rem]:flex-col max-[38rem]:gap-1 max-[38rem]:py-2" id="seller-buy-content">
                               <SellerCard seller={seller} Loadingdiv={Loadingdiv} />
                          </div>
 
@@ -40,12 +41,12 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
                               <Details_card product={product} Loadingdiv={Loadingdiv}/>
                          </section>
 
-                         <div className="w-full bg-[rgb(12_12_12)] flex justify-center items-center">
+                         <div className="w-full bg-[rgb(12_12_12)] flex flex-col gap-4 justify-center items-center">
                               <button
                                    onClick={handleCheckout}
                                    id="purchase-product-buttom"
                                    type="submit"
-                                   className="px-20 whitespace-nowrap h-[3.3rem] rounded-[5px] text-white bg-[#121212] border-2 border-[#578726] cursor-pointer bg-[linear-gradient(to_right,_#12401117_50%,_#121212_50%)] bg-[length:200%_100%] bg-right-bottom transition-[background-position] duration-[400ms] ease-[ease] hover:bg-left-bottom max-[65.0625rem]:w-full max-[65.0625rem]:px-0 max-[38rem]:h-[2.5rem]"
+                                   className="px-20 whitespace-nowrap h-[3.3rem] rounded-[5px] text-white bg-[#121212] border-2 border-[#578726] cursor-pointer bg-[linear-gradient(to_right,_#12401117_50%,_#121212_50%)] bg-[length:200%_100%] bg-right-bottom transition-[background-position] duration-[400ms] ease-[ease] hover:bg-left-bottom max-[65.0625rem]:w-full max-[65.0625rem]:px-0 max-[38rem]:h-[2.75rem]"
                               >
                                    {loading ? (
                                         <img
@@ -59,6 +60,7 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
                                         </span>
                                    )}
                               </button>
+                              <Trust_badges className="flex max-[65.0625rem]:hidden" />
                          </div>
                     </div>
                </div>

@@ -1,4 +1,5 @@
 import LoadingText from "../../../scripts/loadingText";
+import Trust_badges from "./trust-badges";
 
 export default function Cover_product({product, Loadingdiv}){
      return(
@@ -13,16 +14,17 @@ export default function Cover_product({product, Loadingdiv}){
                <div className="max-[65.0625rem]:hidden">
 
                </div>
-               <div className="flex justify-center items-center w-max max-[65.0625rem]:w-full max-[65.0625rem]:items-start max-[38rem]:flex max-[38rem]:h-auto max-[38rem]:justify-center max-[38rem]:items-center">
+               <div className="flex justify-center items-center w-max max-[65.0625rem]:w-full max-[65.0625rem]:flex-col max-[65.0625rem]:justify-start max-[65.0625rem]:items-start max-[65.0625rem]:gap-5 max-[65.0625rem]:bg-[#0c0c0c] max-[65.0625rem]:p-4 max-[38rem]:gap-3 max-[38rem]:p-2">
                          {
                               product.image ? 
-                                   <img className="h-[28.77rem] w-[28.77rem] object-cover block max-[65.0625rem]:h-auto max-[65.0625rem]:min-h-full max-[65.0625rem]:w-full max-[65.0625rem]:aspect-square" src={product.image} alt="product image" />
+                                   <img className="h-[28.77rem] w-[28.77rem] object-cover block max-[65.0625rem]:h-auto max-[65.0625rem]:w-[88%] max-[65.0625rem]:aspect-square" src={product.image} alt="product image" />
                               :
-                                   <div className="h-[28.77rem] w-[28.77rem] object-cover block max-[65.0625rem]:h-auto max-[65.0625rem]:min-h-full max-[65.0625rem]:w-full max-[65.0625rem]:aspect-square">
+                                   <div className="h-[28.77rem] w-[28.77rem] object-cover block max-[65.0625rem]:h-auto max-[65.0625rem]:w-[88%] max-[65.0625rem]:aspect-square">
                                         <Loadingdiv/>
                                    </div>
                                    
                          }
+                         <Trust_badges className="hidden max-[65.0625rem]:flex" />
                </div>
           </>
      )

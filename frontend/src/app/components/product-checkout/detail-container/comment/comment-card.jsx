@@ -55,7 +55,7 @@ export default function Comment_card({ seller }) {
                <>
                     {feedbacks.map((fb, index) => (
                          <article className="flex bg-[#141414] p-2 gap-3 text-white max-[38rem]:p-1 max-[38rem]:gap-2" key={index}>
-                              <div className="p-[.15rem] bg-[#252525]">
+                              <div className="p-[.15rem] bg-[#252525] max-[38rem]:self-start">
                                    <img
                                    className="w-11 h-11 max-[38rem]:w-7 max-[38rem]:h-7"
                                    src={fb.user_img}
@@ -64,7 +64,7 @@ export default function Comment_card({ seller }) {
                               </div>
                               <section className="flex flex-col flex-1 gap-1 min-w-0 pr-4 max-[38rem]:gap-0 max-[38rem]:pr-1">
                                    <p className="text-[12px] text-right w-full text-white/90 max-[38rem]:text-[10px]">{fb.user_username}</p>
-                                   <p className="truncate text-white/70 max-[38rem]:text-[0.8rem]">{fb.comment}</p>
+                                   <p className="truncate text-white/70 max-[38rem]:text-[0.8rem] max-[38rem]:whitespace-normal max-[38rem]:break-words max-[38rem]:line-clamp-2">{fb.comment}</p>
                               </section>
                          </article>
                     ))}

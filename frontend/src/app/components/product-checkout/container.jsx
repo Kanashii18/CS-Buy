@@ -82,13 +82,13 @@ export default function Container({loading}) {
      }, []);
      return (
           <motion.div
-               className="flex flex-col gap-16 w-min h-full max-[65.0625rem]:w-[94%] max-[65.0625rem]:max-w-[52rem] max-[38rem]:gap-4"
+               className="flex flex-col gap-16 w-min h-full max-[65.0625rem]:w-[94%] max-[65.0625rem]:max-w-[52rem] max-[38rem]:gap-6"
                variants={containerVariants}
                initial="hidden"
                animate="visible"
           >
                <motion.div
-                    className="mt-28 h-full w-min flex justify-center gap-[5.6rem] bg-[#050505] p-4 max-[65.0625rem]:grid max-[65.0625rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] max-[65.0625rem]:gap-4 max-[65.0625rem]:w-full max-[65.0625rem]:h-auto max-[38rem]:gap-2 max-[38rem]:p-2"
+                    className="mt-28 h-full w-min flex justify-center gap-[5.6rem] bg-[#050505] p-4 max-[65.0625rem]:grid max-[65.0625rem]:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)] max-[65.0625rem]:gap-5 max-[65.0625rem]:w-full max-[65.0625rem]:h-auto max-[38rem]:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] max-[38rem]:gap-3 max-[38rem]:p-3"
                     variants={itemVariants}
                >
                     <div className="w-min p-4 bg-[#0c0c0c] h-auto flex flex-col gap-[1.1rem] justify-self-center self-center max-[65.0625rem]:contents">
