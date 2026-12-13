@@ -36,13 +36,13 @@ export default function Comment_card({ seller }) {
 
      if (loading) return (
           <>
-          <article className="flex bg-[#141414] p-2 gap-3 text-white">
-               <div className="p-[.15rem] bg-[#161616] w-11 h-11">
+          <article className="flex bg-[#141414] p-2 gap-3 text-white max-[38rem]:p-1 max-[38rem]:gap-2">
+               <div className="p-[.15rem] bg-[#161616] w-11 h-11 max-[38rem]:w-7 max-[38rem]:h-7">
                     <Loadingdiv size={"20px"}/>
                </div>
           </article>
-          <article className="flex bg-[#141414] p-2 gap-3 text-white">
-               <div className="p-[.15rem] bg-[#161616] w-11 h-11">
+          <article className="flex bg-[#141414] p-2 gap-3 text-white max-[38rem]:p-1 max-[38rem]:gap-2">
+               <div className="p-[.15rem] bg-[#161616] w-11 h-11 max-[38rem]:w-7 max-[38rem]:h-7">
                     <Loadingdiv size={"20px"}/>
                </div>
           </article>
@@ -54,17 +54,17 @@ export default function Comment_card({ seller }) {
           {feedbacks.length !== 0 ? 
                <>
                     {feedbacks.map((fb, index) => (
-                         <article className="flex bg-[#141414] p-2 gap-3 text-white" key={index}>
+                         <article className="flex bg-[#141414] p-2 gap-3 text-white max-[38rem]:p-1 max-[38rem]:gap-2" key={index}>
                               <div className="p-[.15rem] bg-[#252525]">
                                    <img
-                                   className="w-11 h-11"
+                                   className="w-11 h-11 max-[38rem]:w-7 max-[38rem]:h-7"
                                    src={fb.user_img}
                                    alt={`${fb.user_username}'s photo`}
                                    />
                               </div>
-                              <section className="flex flex-col flex-1 gap-1 min-w-0 pr-4">
-                                   <p className="text-[12px] text-right w-full text-white/90">{fb.user_username}</p>
-                                   <p className="truncate text-white/70">{fb.comment}</p>
+                              <section className="flex flex-col flex-1 gap-1 min-w-0 pr-4 max-[38rem]:gap-0 max-[38rem]:pr-1">
+                                   <p className="text-[12px] text-right w-full text-white/90 max-[38rem]:text-[10px]">{fb.user_username}</p>
+                                   <p className="truncate text-white/70 max-[38rem]:text-[0.8rem]">{fb.comment}</p>
                               </section>
                          </article>
                     ))}
