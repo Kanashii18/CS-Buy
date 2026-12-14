@@ -5,13 +5,13 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 const loaderSvg = "../assets/icons/loader/payment_loader.svg";
 
-export default function Purchase_Container({product,seller, Loadingdiv}){
-     const [loading,setLoading] = useState(false);
+export default function Purchase_Container({ product, seller, Loadingdiv }) {
+     const [loading, setLoading] = useState(false);
      const router = useRouter();
      const [error, setError] = useState(null);
 
-     const handleCheckout = async() => {
-          if(!product.product_id) return;
+     const handleCheckout = async () => {
+          if (!product.product_id) return;
           setLoading(true);
           setError(null);
 
@@ -19,26 +19,37 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
                method: "POST",
                headers: { "Content-Type": "application/json" },
                credentials: "include",
-               body: JSON.stringify({ product_id: product.product_id })
+               body: JSON.stringify({ product_id: product.product_id }),
           });
           const data = await res.json();
-          if(data.error === "Unauthorized") return router.push(`/register?return=/product?id=${product.product_id}`);
+          if (data.error === "Unauthorized")
+               return router.push(
+                    `/register?return=/product?id=${product.product_id}`,
+               );
 
           router.push(`/product/checkout?session_id=${data.session_id}`);
           setLoading(false);
-
      };
-          
-     return(
+
+     return (
           <>
                <div className="flex h-full">
                     <div className="w-full h-full flex flex-col justify-center items-center gap-10 max-[65.0625rem]:justify-between max-[65.0625rem]:gap-5 max-[38rem]:gap-3">
-                         <div className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center max-[65.0625rem]:mt-0 max-[65.0625rem]:w-full max-[38rem]:h-auto max-[38rem]:flex-col max-[38rem]:gap-1 max-[38rem]:py-2" id="seller-buy-content">
-                              <SellerCard seller={seller} Loadingdiv={Loadingdiv} />
+                         <div
+                              className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center max-[65.0625rem]:mt-0 max-[65.0625rem]:w-full max-[38rem]:h-auto max-[38rem]:grid max-[38rem]:grid-cols-[auto_minmax(0,auto)] max-[38rem]:justify-center max-[38rem]:items-center max-[38rem]:gap-x-2 max-[38rem]:gap-y-[0.15rem] max-[38rem]:px-2 max-[38rem]:py-2"
+                              id="seller-buy-content"
+                         >
+                              <SellerCard
+                                   seller={seller}
+                                   Loadingdiv={Loadingdiv}
+                              />
                          </div>
 
                          <section className="flex justify-center items-center h-min w-full max-[65.0625rem]:flex-1">
-                              <Details_card product={product} Loadingdiv={Loadingdiv}/>
+                              <Details_card
+                                   product={product}
+                                   Loadingdiv={Loadingdiv}
+                              />
                          </section>
 
                          <div className="w-full bg-[rgb(12_12_12)] flex flex-col gap-4 justify-center items-center">
@@ -65,5 +76,5 @@ export default function Purchase_Container({product,seller, Loadingdiv}){
                     </div>
                </div>
           </>
-     )
+     );
 }
