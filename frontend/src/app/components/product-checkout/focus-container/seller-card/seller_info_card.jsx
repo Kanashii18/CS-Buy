@@ -19,13 +19,13 @@ export default function seller_card({ seller, Loadingdiv }) {
                                    </div>
                               )}
                          </div>
-                         <h3 className="max-[65.0625rem]:min-w-0 max-[65.0625rem]:truncate max-[65.0625rem]:text-[hsl(0_0%_80%)]">
+                         <h3 className="max-[65.0625rem]:min-w-0 max-[65.0625rem]:truncate max-[65.0625rem]:text-[hsl(0_0%_80%)] max-[65.0625rem]:text-left">
                               {seller.img && seller.username ? (
                                    <strong className="text-[hsl(0_0%_80%)] text-xs">
                                         {seller.username}
                                    </strong>
                               ) : (
-                                   <div className=" w-16 h-5.5 bg-white/5 max-[38rem]:h-6 max-[38rem]:mx-auto">
+                                   <div className=" w-16 h-5.5 bg-white/5 max-[38rem]:h-6">
                                         <Loadingdiv />
                                    </div>
                               )}
