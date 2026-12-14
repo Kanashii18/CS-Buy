@@ -14,8 +14,11 @@ export default function seller_card({product, Loadingdiv}){
                                                   {product.deliveryUnit}
                                              </span>
                                              :
-                                             <div className="w-[3.5rem] h-[1.9rem] object-cover object-center rounded-[75%]">
-                                                  <Loadingdiv/> 
+                                             <div aria-hidden="true" className="relative text-[24px] border-b-[0.1rem] border-b-transparent whitespace-nowrap font-[detailsFont] font-light max-[65.0625rem]:text-[1.2rem] max-[38rem]:text-[0.8rem]">
+                                                  <span className="invisible">10 Days</span>
+                                                  <div className="absolute inset-0">
+                                                       <Loadingdiv/>
+                                                  </div>
                                              </div>
                                         }
 
@@ -33,8 +36,11 @@ export default function seller_card({product, Loadingdiv}){
                                                   10 Days
                                              </span>
                                              :
-                                             <div className="w-[79.3px] h-[1.9rem] object-cover object-center rounded-[75%]">
-                                                  <Loadingdiv/> 
+                                             <div aria-hidden="true" className="relative text-[24px] border-b-[0.1rem] border-b-transparent whitespace-nowrap font-[detailsFont] font-light max-[65.0625rem]:text-[1.2rem] max-[38rem]:text-[0.8rem]">
+                                                  <span className="invisible">10 Days</span>
+                                                  <div className="absolute inset-0">
+                                                       <Loadingdiv/>
+                                                  </div>
                                              </div>
                                         }
                                    </strong>

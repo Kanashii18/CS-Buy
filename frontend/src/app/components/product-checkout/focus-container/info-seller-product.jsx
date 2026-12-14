@@ -36,7 +36,7 @@ export default function Purchase_Container({ product, seller, Loadingdiv }) {
                <div className="flex h-full">
                     <div className="w-full h-full flex flex-col justify-center items-center gap-10 max-[65.0625rem]:justify-between max-[65.0625rem]:gap-5 max-[38rem]:gap-3">
                          <div
-                              className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center max-[65.0625rem]:mt-0 max-[65.0625rem]:w-full max-[38rem]:h-auto max-[38rem]:grid max-[38rem]:grid-cols-[auto_minmax(0,auto)] max-[38rem]:justify-center max-[38rem]:items-center max-[38rem]:gap-x-2 max-[38rem]:gap-y-[0.15rem] max-[38rem]:px-2 max-[38rem]:py-2"
+                              className="mt-[2.8%] h-12 w-4/5 rounded-[0.23rem] bg-[hsl(0_0%_7%)] flex items-center justify-center text-center max-[65.0625rem]:mt-0 max-[65.0625rem]:w-full max-[38rem]:h-auto max-[38rem]:flex-col max-[38rem]:gap-[0.2rem] max-[38rem]:px-2 max-[38rem]:py-2"
                               id="seller-buy-content"
                          >
                               <SellerCard
